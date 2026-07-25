@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وب سایت شخصی</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="./styles/all.min.css">
+    <script src="./js/all.min.js" defer></script>
+    <script src="./js/theme.js" defer></script>
+</head>
+
+<body class="bg-gray-200 dark:bg-gray-950 font-nima scroll-smooth">
+
+    <!---------------------- Start Header  --------------------->
+    <header class="mt-2">
+        <!-------------------- Menu Desktop ----------------->
+        <div class="md:grid md:grid-cols-[200px_auto_200px] py-4 px-4 items-center dark:text-gray-300
+        hidden md:text-xs xl:text-base
+        ">
+            <!-- Logo -->
+            <div class="justify-self-center w-13 h-13">
+                <img src="./image/Logo Inova.png" alt="logo">
+            </div>
+            <!-- Menu -->
+            <nav>
+                <ul class="flex gap-5 font-bold *:hover:text-cyan-700 *:duration-500">
+                    <li><a href="#">صفحه ی اصلی</a></li>
+                    <li><a href="#">درباره من</a></li>
+                    <li><a href="#">خدمات</a></li>
+                    <li><a href="#">نمونه کار ها</a></li>
+                    <li><a href="#">صفحات دیگر</a></li>
+                    <li><a href="#">تماس بگیرید</a></li>
+                </ul>
+            </nav>
+            <!-- Theme Button -->
+            <div class="justify-self-center">
+                <button
+                    class="themeToggle relative w-20 h-9 rounded-full bg-gray-200 dark:bg-gray-700 transition-all duration-300 shadow-inner">
+                    <span
+                        class="themeIcon absolute top-1 right-1 w-7 h-7 rounded-full bg-white dark:bg-blue-50 shadow-md flex items-center justify-center text-lg transition-all duration-300">
+                        🌙
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <!-------------------- Menu Mobile ----------------->
+        <div class="grid grid-cols-3 justify-between px-4 py-1 md:hidden items-center dark:text-white">
+            <!-- Menu -->
+            <div class="relative">
+                <button id="menuHumberger">
+                    <i class="menuHumberger fa-solid fa-bars text-3xl cursor-pointer dark:text-white">
+                    </i>
+                </button>
+
+                <!-- منوی کشویی -->
+                <div id="boxMenu"
+                    class="hidden absolute top-full right-0 mt-2 w-48 bg-white dark:bg-gray-800 shadow-xl rounded-lg py-2 z-50">
+                    <a href="#" class="nav_links">صفحه اصلی</a>
+                    <a href="#" class="nav_links">درباره من</a>
+                    <a href="#" class="nav_links">خدمات</a>
+                    <a href="#" class="nav_links">نمونه کارها</a>
+                    <a href="#" class="nav_links">صفحات دیگر</a>
+                    <a href="#" class="nav_links">تماس</a>
+                </div>
+            </div>
+            <!-- Logo -->
+            <div>
+                <img class="w-13 h-13 justify-self-center" src="./image/about-us.png" alt="logo">
+            </div>
+            <!-- Theme Button -->
+            <div class="justify-self-end">
+                <button
+                    class="themeToggle relative w-18 h-8 rounded-full bg-gray-200 dark:bg-gray-700 transition-all duration-300 shadow-inner">
+                    <span
+                        class="themeIcon absolute top-0.5 right-0.5 w-7 h-7 rounded-full bg-white dark:bg-blue-50 shadow-md flex items-center justify-center text-lg transition-all duration-300">
+                        🌙
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!---------------------- End Header  --------------------->
+
+
+    <!---------------------- Start Hero  --------------------->
+    <section class="min-h-[70vh] mt-5 md:mt-15 px-5 max-w-310 mx-auto">
+        <!-- Content Hero & img -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0 md:gap-10 items-center justify-between">
+            <!-- content -->
+            <div>
+                <div class="flex items-center">
+                    <img class="animate-bounce" src="./image/cube.png" alt="cube">
+                    <span class="font-medium text-accent-blue-dark">طراح خلاق</span>
+                </div>
+                <div class="space-y-5">
+                    <h1 class="text-4xl md:text-6xl text-center md:text-right font-black leading-20 dark:text-gray-300">
+                        سلام , در
+                        <span class="dark:text-accent-blue-dark">اینوا</span> هستیم خدمت شما
+                    </h1>
+                    <button class="btn-primery hidden md:block">ارسال</button>
+                </div>
+            </div>
+            <!-- img -->
+            <div>
+                <img class="md:block drop-shadow-[0_0_15px_#3B82F6] w-[80%] justify-self-center md:justify-self-end h-[80%]"
+                    src="./image/about-us.png" alt="">
+            </div>
+        </div>
+        <!-- Shape Hero -->
+        <span
+            class="hidden md:block absolute top-50 left-180 text-4xl text-accent-blue-dark/30 animate-[spin_5000ms_infinite]"><i
+                class="fas fa-infinity"></i></span>
+        <span class="hidden md:block absolute bottom-50 left-200 text-7xl text-accent-blue/20 "><i
+                class="fas fa-address-card animate-[spin_3000ms_infinite]"></i></span>
+    </section>
+    <!---------------------- End Hero  --------------------->
+
+
+    <!---------------------- Start Service  --------------------->
+    <section class="bg-[#1a1d88] mt-16 md:mt-32 py-16 md:py-28 px-5 md:px-15">
+        <div class="max-w-8xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- feacture 1-->
+            <div
+                class="cursor-pointer hover:bg-white/90 duration-500 group 
+                rounded-2xl p-6 md:p-10 flex flex-col space-y-6 md:space-y-10 hover:shadow-2xl 
+                transition-all min-h-80 bg-white/5 backdrop-blur-sm border border-white/10 shadow-lg md:border-none md:bg-transparent md:shadow-none">
+                <img src="./image/se-icon1.png" alt="آیکون طراحی محصول" class="w-16 h-16 object-contain">
+                <div>
+                    <h3
+                        class="text-2xl md:text-3xl text-white font-black mb-4 group-hover:text-gray-900 transition-colors">
+                        طراحی محصول
+                    </h3>
+                    <p class="text-gray-300 max-w-xs mb-8 group-hover:text-gray-700 transition-colors">
+                        من تحقیق می‌کنم و ایده‌های لذت‌بخش پیشرو ایجاد می‌کنم.
+                    </p>
+                    <a href="#"
+                        class="text-blue-400 font-medium hover:text-blue-600 group-hover:text-blue-700 transition-colors inline-flex items-center gap-1">
+                        ادامه مطلب
+                        <span class="transform group-hover:translate-x-1 transition-transform">←</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- feature 2-->
+            <div
+                class="cursor-pointer hover:bg-white/90 duration-500 group 
+                rounded-2xl p-6 md:p-10 flex flex-col space-y-6 md:space-y-10 hover:shadow-2xl 
+                transition-all min-h-80 bg-white/5 backdrop-blur-sm border border-white/10 shadow-lg md:border-none md:bg-transparent md:shadow-none">
+                <img src="./image/se-icon2.png" alt="آیکون طراحی وب" class="w-16 h-16 object-contain">
+                <div>
+                    <h3
+                        class="text-2xl md:text-3xl text-white font-black mb-4 group-hover:text-gray-900 transition-colors">
+                        طراحی وب سایت
+                    </h3>
+                    <p class="text-gray-300 max-w-xs mb-8 group-hover:text-gray-700 transition-colors">
+                        من تحقیق می‌کنم و ایده‌های لذت‌بخش پیشرو ایجاد می‌کنم.
+                    </p>
+                    <a href="#"
+                        class="text-blue-400 font-medium hover:text-blue-600 group-hover:text-blue-700 transition-colors inline-flex items-center gap-1">
+                        ادامه مطلب
+                        <span class="transform group-hover:translate-x-1 transition-transform">←</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- feature 3 -->
+            <div
+                class="cursor-pointer hover:bg-white/90 duration-500 group 
+                rounded-2xl p-6 md:p-10 flex flex-col space-y-6 md:space-y-10 hover:shadow-2xl 
+                transition-all min-h-80 bg-white/5 backdrop-blur-sm border border-white/10 shadow-lg md:border-none md:bg-transparent md:shadow-none">
+                <img src="./image/se-icon3.png" alt="آیکون توسعه بازی" class="w-16 h-16 object-contain">
+                <div>
+                    <h3
+                        class="text-2xl md:text-3xl text-white font-black mb-4 group-hover:text-gray-900 transition-colors">
+                        توسعه بازی
+                    </h3>
+                    <p class="text-gray-300 max-w-xs mb-8 group-hover:text-gray-700 transition-colors">
+                        من تحقیق می‌کنم و ایده‌های لذت‌بخش پیشرو ایجاد می‌کنم.
+                    </p>
+                    <a href="#"
+                        class="text-blue-400 font-medium hover:text-blue-600 group-hover:text-blue-700 transition-colors inline-flex items-center gap-1">
+                        ادامه مطلب
+                        <span class="transform group-hover:translate-x-1 transition-transform">←</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!---------------------- End Service  --------------------->
+
+
+    <!---------------------- Start Slider  --------------------->
+    <section class="py-16 px-4 md:px-12 bg-transparent max-w-7xl mx-auto overflow-hidden">
+
+        <!-- Header Slider -->
+        <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 mb-10 relative">
+            <!-- Right -->
+            <div class="flex items-center gap-4 px-1">
+                <div>
+                    <div class="flex items-center">
+                        <img class="w-22 animate-[bounce_2s_infinite_alternate]" src="./image/cube.png" alt="cube">
+                        <h3 class="text-blue-600 font-bold text-lg">نمونه کارها</h3>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black text-gray-900 dark:text-gray-300 mt-1">آثار اخیر</h2>
+                    <p class="text-gray-500 text-sm mt-2 max-w-lg">بالاتر از مخلوقِ حکومت مبارک آورد. ضرب‌شون کن یکی
+                        میشه جمع آوری آنهای خود حیوان مبارک.</p>
+                </div>
+            </div>
+            <!-- Left -->
+            <div class="flex gap-3 lg:absolute lg:left-0 lg:top-10">
+                <button id="prevSlide"
+                    class="p-3 hover:text-gray-100 border border-gray-300 rounded-sm hover:bg-blue-700 transition">
+                    <i class="fa-solid fa-chevron-left w-5 h-5 dark:text-gray-100"></i>
+                </button>
+                <button id="nextSlide"
+                    class="p-3 hover:text-gray-100 border border-gray-300 rounded-sm hover:bg-blue-700 transition">
+                    <i class="fa-solid fa-chevron-right w-5 h-5 dark:text-gray-100"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Body Slider -->
+        <div id="sliderContent" class="flex flex-nowrap gap-6 overflow-x-auto scroll-smooth slider-container pb-4">
+
+            <!-- Card 1 -->
+            <div
+                class="min-w-75 md:min-w-87.5 flex-1 bg-white rounded-sm overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition hover:-translate-y-1">
+                <div class="h-64 w-full bg-gray-300"></div>
+                <div class="p-4 relative">
+                    <span class="text-blue-500 text-xs font-bold block mb-1">وب سایت، داشبورد</span>
+                    <h3 class="text-lg font-bold text-gray-800 mb-6">داشبورد بزرگ جکسون</h3>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="min-w-75 md:min-w-87.5 flex-1 bg-white rounded-sm overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition hover:-translate-y-1">
+                <div class="h-64 w-full bg-gray-300"></div>
+                <div class="p-4">
+                    <span class="text-blue-500 text-xs font-bold block mb-1">UI, UX, iOS</span>
+                    <h3 class="text-lg font-bold text-gray-800">Vision UX Service</h3>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                class="min-w-75 md:min-w-87.5 flex-1 bg-white rounded-sm overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition hover:-translate-y-1">
+                <div class="h-64 w-full bg-gray-300"></div>
+                <div class="p-4">
+                    <span class="text-blue-500 text-xs font-bold block mb-1">طراحی، اپلیکیشن</span>
+                    <h3 class="text-lg font-bold text-gray-800">Helix iOS طراحی اپلیکیشن</h3>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+                class="min-w-75 md:min-w-87.5 flex-1 bg-white rounded-sm overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition hover:-translate-y-1">
+                <div class="h-64 w-full bg-gray-300"></div>
+                <div class="p-4">
+                    <span class="text-blue-500 text-xs font-bold block mb-1">گرافیک</span>
+                    <h3 class="text-lg font-bold text-gray-800">پروژه برندینگ</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!---------------------- End Slider  --------------------->
+
+    <!----------------- Start Status Section ----------------->
+    <section class="bg-gray-300 py-6 px-5">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-4">
+            <!-- Status 1 -->
+            <div class="space-y-1 mb-5 flex flex-col justify-center items-center">
+                <img src="./image/cube.png" alt="cube">
+                <h1 class="font-black text-6xl md:text-4xl lg:text-5xl">۱۲۰</h1>
+                <span class="block text-gray-500 text-lg md:text-sm mt-2">پروژه های فعال</span>
+            </div>
+            <!-- Status 2 -->
+            <div class="space-y-1 mb-5 flex flex-col justify-center items-center">
+                <img src="./image/cube.png" alt="cube">
+                <h1 class="font-black text-6xl md:text-4xl lg:text-5xl">۵K</h1>
+                <span class="block text-gray-500 text-lg md:text-sm mt-2">پروژه از قبل انجام شده است</span>
+            </div>
+            <!-- Status 3 -->
+            <div class="space-y-1 mb-5 flex flex-col justify-center items-center">
+                <img src="./image/cube.png" alt="cube">
+                <h1 class="font-black text-6xl md:text-4xl lg:text-5xl">M۰</h1>
+                <span class="block text-gray-500 text-lg md:text-sm mt-2">دنبال کنندگان چند پلتفرمی</span>
+            </div>
+            <!-- Status 4 -->
+            <div class="space-y-1 mb-5 flex flex-col justify-center items-center">
+                <img src="./image/cube.png" alt="cube">
+                <h1 class="font-black text-6xl md:text-4xl lg:text-5xl">۱۰۰</h1>
+                <span class="block text-gray-500 text-lg md:text-sm mt-2">کشور لمس شد</span>
+            </div>
+        </div>
+    </section>
+    <!----------------- End Status Section ------------------->
+
+    <!--------------------- Start Customers  ----------------->
+    <div class="max-w-7xl mx-auto mt-5 px-4 py-12 sm:px-6 lg:px-8">
+
+        <!-- Caption -->
+        <div class="text-center md:text-right mb-10">
+            <span class="text-sm text-accent-blue font-black">بازخورد مشتری</span>
+            <h2 class="text-3xl mt-2 font-black text-gray-900 dark:text-white">مورد اعتماد مشتریان</h2>
+        </div>
+
+        <!-- grid-box -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!--  Card 1 -->
+            <div
+                class="bg-gray-100 dark:bg-gray-800 rounded-xl cursor-pointer shadow-sm p-6 border border-gray-100 dark:border-gray-700 transition-all hover:border hover:border-accent-blue">
+                <!-- img -->
+                <div class="justify-self-center py-5">
+                    <img src="./image/testi_avatar.png" alt="test">
+                </div>
+                <!-- body -->
+                <p class="text-gray-700 dark:text-gray-300 text-lg md:text-xl leading-8 mt-4 mb-6">
+                    "من دوست دارم با شما ملاقات کنم تا در مورد سرمایه‌گذاری و همکاری خود صحبت کنیم."
+                </p>
+                <!-- footer -->
+                <div class="flex items-center gap-3 pt-4 border-t border-gray-100 dark:border-gray-700">
+                    <div>
+                        <div class="font-black font-sm text-gray-900 dark:text-white">سامان حیدری</div>
+                        <div class="text-sm text-gray-500 dark:text-gray-400">توسعه دهنده وب</div>
+                    </div>
+                </div>
+            </div>
+            <!--  Card 2 -->
+            <div
+                class="bg-gray-100 dark:bg-gray-800 rounded-xl cursor-pointer  shadow-sm p-6 border border-gray-100 dark:border-gray-700 transition-all hover:border hover:border-accent-blue">
+                <!-- img -->
+                <div class="justify-self-center py-5">
+                    <img src="./image/testi_avatar.png" alt="test">
+                </div>
+                <!-- body -->
+                <p class="text-gray-700 dark:text-gray-300 text-lg md:text-xl leading-8 mt-4 mb-6">
+                    "من دوست دارم با شما ملاقات کنم تا در مورد سرمایه‌گذاری و همکاری خود صحبت کنیم."
+                </p>
+                <!-- footer -->
+                <div class="flex items-center gap-3 pt-4 border-t border-gray-100 dark:border-gray-700">
+                    <div>
+                        <div class="font-black font-sm text-gray-900 dark:text-white">علی فضلی</div>
+                        <div class="text-sm text-gray-500 dark:text-gray-400">توسعه دهنده وب</div>
+                    </div>
+                </div>
+            </div>
+            <!--  Card 3 -->
+            <div
+                class="bg-gray-100 dark:bg-gray-800 rounded-xl cursor-pointer  shadow-sm p-6 border border-gray-100 dark:border-gray-700 transition-all hover:border hover:border-accent-blue">
+                <!-- img -->
+                <div class="justify-self-center py-5">
+                    <img src="./image/testi_avatar.png" alt="test">
+                </div>
+                <!-- body -->
+                <p class="text-gray-700 dark:text-gray-300 text-lg md:text-xl leading-8 mt-4 mb-6">
+                    "من دوست دارم با شما ملاقات کنم تا در مورد سرمایه‌گذاری و همکاری خود صحبت کنیم."
+                </p>
+                <!-- footer -->
+                <div class="flex items-center gap-3 pt-4 border-t border-gray-100 dark:border-gray-700">
+                    <div>
+                        <div class="font-black font-sm text-gray-900 dark:text-white">حسین اکبری</div>
+                        <div class="text-sm text-gray-500 dark:text-gray-400">توسعه دهنده وب</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--------------------- Start Customers  ----------------->
+
+
+
+    <!-------------------- Start Skills  ---------------------->
+
+    <div class="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+        <!-- Caption -->
+        <div class="text-center md:text-right mb-10">
+            <p class="mt-4 text-accent-blue font-black mb-2 max-w-2xl text-sm">توانمندی‌ها و تخصص‌های حرفه‌ای</p>
+            <h2 class="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white">مهارت‌های من</h2>
+        </div>
+        <!-- Grid-System -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Skill 1-->
+            <div
+                class="skill-card bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 p-6 flex flex-col transition-all duration-300">
+                <!-- Top -->
+                <div class="flex items-center justify-between mb-4">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-linear-to-br from-indigo-500 to-indigo-600 dark:from-indigo-600 dark:to-indigo-700 flex items-center justify-center shadow-md">
+                        <i class="fas fa-laptop-code text-white text-2xl"></i>
+                    </div>
+                    <div
+                        class="text-indigo-500 dark:text-indigo-400 text-sm font-medium px-2 py-1 bg-indigo-50 dark:bg-indigo-950/40 rounded-full">
+                        پیشرفته
+                    </div>
+                </div>
+                <!-- Body -->
+                <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">توسعه وب حرفه‌ای</h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                    ساخت اپلیکیشن‌های مدرن با React، Next.js، TypeScript و معماری component-based.
+                </p>
+                <!-- Footer -->
+                <div class="flex flex-wrap gap-2 mt-auto pt-3">
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">React</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Next.js</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Tailwind</span>
+                </div>
+            </div>
+
+            <!-- Skill 2-->
+            <div
+                class="skill-card bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 p-6 flex flex-col transition-all duration-300">
+                <!-- Top -->
+                <div class="flex items-center justify-between mb-4">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-linear-to-br from-emerald-500 to-teal-600 flex items-center justify-center shadow-md">
+                        <i class="fas fa-mobile-alt text-white text-2xl"></i>
+                    </div>
+                    <div
+                        class="text-emerald-600 dark:text-emerald-400 text-sm font-medium px-2 py-1 bg-emerald-50 dark:bg-emerald-950/40 rounded-full">
+                        حرفه‌ای
+                    </div>
+                </div>
+                <!-- Body -->
+                <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">طراحی واکنش‌گرا و ریسپانسیو</h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                    پیاده‌سازی رابط‌های کاربری سیال با رویکرد Mobile-First و تطابق با تمام دستگاه‌ها.
+                </p>
+                <!-- Footer -->
+                <div class="flex flex-wrap gap-2 mt-auto pt-3">
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Flex/Grid</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Media
+                        Queries</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">CSS
+                        Frameworks</span>
+                </div>
+            </div>
+
+            <!-- Skill 3-->
+            <div
+                class="skill-card bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 p-6 flex flex-col transition-all duration-300">
+                <!-- Top -->
+                <div class="flex items-center justify-between mb-4">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-linear-to-br from-amber-500 to-orange-600 flex items-center justify-center shadow-md">
+                        <i class="fas fa-code-branch text-white text-2xl"></i>
+                    </div>
+                    <div
+                        class="text-amber-600 dark:text-amber-400 text-sm font-medium px-2 py-1 bg-amber-50 dark:bg-amber-950/40 rounded-full">
+                        تخصصی
+                    </div>
+                </div>
+                <!-- Body -->
+                <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">ابزارهای مدرن توسعه</h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                    مدیریت نسخه با Git، یکپارچه‌سازی مداوم، و گردش کار حرفه‌ای با GitHub Actions.
+                </p>
+                <!-- Footer -->
+                <div class="flex flex-wrap gap-2 mt-auto pt-3">
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Git/GitHub</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">CI/CD</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Figma</span>
+                </div>
+            </div>
+
+            <!-- Skill 4-->
+            <div
+                class="skill-card bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 p-6 flex flex-col transition-all duration-300">
+                <!-- Top -->
+                <div class="flex items-center justify-between mb-4">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-linear-to-br from-rose-500 to-pink-600 flex items-center justify-center shadow-md">
+                        <i class="fas fa-tasks text-white text-2xl"></i>
+                    </div>
+                    <div
+                        class="text-rose-600 dark:text-rose-400 text-sm font-medium px-2 py-1 bg-rose-50 dark:bg-rose-950/40 rounded-full">
+                        مدیریت
+                    </div>
+                </div>
+                <!-- Body -->
+                <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">مدیریت پروژه و متدولوژی‌های چابک</h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                    برنامه‌ریزی، اولویت‌بندی و هدایت تیم با Scrum/Kanban و ابزارهای Jira و Trello.
+                </p>
+                <!-- Footer -->
+                <div class="flex flex-wrap gap-2 mt-auto pt-3">
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Agile</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Jira</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Trello</span>
+                </div>
+            </div>
+
+            <!-- Skill 5-->
+            <div
+                class="skill-card bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 p-6 flex flex-col transition-all duration-300">
+                <!-- Top -->
+                <div class="flex items-center justify-between mb-4">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-linear-to-br from-sky-500 to-blue-600 flex items-center justify-center shadow-md">
+                        <i class="fas fa-plug text-white text-2xl"></i>
+                    </div>
+                    <div
+                        class="text-sky-600 dark:text-sky-400 text-sm font-medium px-2 py-1 bg-sky-50 dark:bg-sky-950/40 rounded-full">
+                        یکپارچه
+                    </div>
+                </div>
+                <!-- Body -->
+                <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">API و ارتباطات سرویس</h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                    طراحی و پیاده‌سازی RESTful API، کار با GraphQL، و مدیریت وضعیت با React Query.
+                </p>
+                <!-- Footer -->
+                <div class="flex flex-wrap gap-2 mt-auto pt-3">
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">REST</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">GraphQL</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Axios</span>
+                </div>
+            </div>
+
+            <!-- Skill 6-->
+            <div
+                class="skill-card bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 p-6 flex flex-col transition-all duration-300">
+                <!-- Top -->
+                <div class="flex items-center justify-between mb-4">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-linear-to-br from-violet-500 to-purple-600 flex items-center justify-center shadow-md">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <div
+                        class="text-violet-600 dark:text-violet-400 text-sm font-medium px-2 py-1 bg-violet-50 dark:bg-violet-950/40 rounded-full">
+                        پیشرفته
+                    </div>
+                </div>
+                <!-- Body -->
+                <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">بهینه‌سازی عملکرد و SEO</h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                    افزایش سرعت بارگذاری، بهبود Core Web Vitals، سئوی فنی و lazy loading.
+                </p>
+                <!-- Footer -->
+                <div class="flex flex-wrap gap-2 mt-auto pt-3">
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Lighthouse</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Web
+                        Vitals</span>
+                    <span
+                        class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-md">Next/Image</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-------------------- Start Skills ---------------------->
+
+
+
+    
+    <!------------------- Start Contact  --------------------->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+        <!-- Head -->
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white">
+                ارتباط با ما
+            </h2>
+            <div class="w-20 h-1 bg-linear-to-r from-indigo-500 to-purple-500 mx-auto mt-3 rounded-full"></div>
+            <p class="mt-5 text-gray-600 dark:text-gray-300 text-lg">
+                خوشحال می‌شویم نظرات و سوالات شما را بشنویم. فرم زیر را پر کنید.
+            </p>
+        </div>
+
+        <!-- Content -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+            <!-- Right -->
+            <div
+                class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg overflow-hidden border border-gray-100 dark:border-gray-700">
+                <div class="p-6 sm:p-8">
+                    <!-- Head -->
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="fas fa-phone-alt text-indigo-600 dark:text-indigo-400 text-xl"></i>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white">اطلاعات تماس</h3>
+                    </div>
+                    <!-- Body -->
+                    <div class="space-y-5">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="shrink-0 w-10 h-10 rounded-full bg-indigo-100 dark:bg-indigo-900/50 flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-indigo-600 dark:text-indigo-400"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-900 dark:text-white">آدرس</p>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm">آمل خیابان ملت، برج تجاری وب</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="shrink-0 w-10 h-10 rounded-full bg-indigo-100 dark:bg-indigo-900/50 flex items-center justify-center">
+                                <i class="fas fa-phone-alt text-indigo-600 dark:text-indigo-400"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-900 dark:text-white">تلفن</p>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm">0911-125-5898</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="shrink-0 w-10 h-10 rounded-full bg-indigo-100 dark:bg-indigo-900/50 flex items-center justify-center">
+                                <i class="fas fa-envelope text-indigo-600 dark:text-indigo-400"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-900 dark:text-white">ایمیل</p>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm">info@Inova.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Footer -->
+                    <div class="mt-8 pt-6 border-t border-gray-200 dark:border-gray-700">
+                        <p class="text-gray-700 dark:text-gray-300 font-medium mb-3">ما را در شبکه‌های اجتماعی دنبال
+                            کنید</p>
+                        <div class="flex gap-3">
+                            <a href="#"
+                                class="w-10 h-10 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-indigo-600 hover:text-white transition-colors">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#"
+                                class="w-10 h-10 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-indigo-600 hover:text-white transition-colors">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#"
+                                class="w-10 h-10 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-indigo-600 hover:text-white transition-colors">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Left -->
+            <div
+                class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg overflow-hidden border border-gray-100 dark:border-gray-700">
+                <!-- Content -->
+                <div class="p-6 sm:p-8">
+                    <!-- Head -->
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="fas fa-pen-alt text-indigo-600 dark:text-indigo-400 text-xl"></i>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white">ارسال پیام</h3>
+                    </div>
+                    <!-- Form -->
+                    <form class="space-y-5">
+                        <div>
+                            <label class="block text-gray-700 dark:text-gray-300 text-sm font-medium mb-2">نام و نام
+                                خانوادگی</label>
+                            <input type="text" placeholder="مثال: رضا حسینی"
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none input-focus transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 dark:text-gray-300 text-sm font-medium mb-2">آدرس
+                                ایمیل</label>
+                            <input type="email" placeholder="example@domain.com"
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none input-focus transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 dark:text-gray-300 text-sm font-medium mb-2">موضوع</label>
+                            <input type="text" placeholder="موضوع پیام"
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none input-focus transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 dark:text-gray-300 text-sm font-medium mb-2">پیام
+                                شما</label>
+                            <textarea rows="4" placeholder="متن پیام خود را بنویسید..."
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none input-focus transition resize-none"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-linear-to-r from-indigo-600 to-indigo-700 hover:from-indigo-700 hover:to-indigo-800 text-white font-bold py-3 px-6 rounded-xl shadow-md transition-all duration-200 flex items-center justify-center gap-2">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>ارسال پیام</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!------------------- End Contact  --------------------->
+
+
+
+    <!-------------------- Start Footer --------------->
+    <footer class="bg-gray-50 dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+            <!-- Top -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center text-center md:text-right">
+
+                <!-- Right Logo and Text-->
+                <div class="order-2 md:order-1">
+                    <h3 class="text-xl font-bold text-gray-800 dark:text-white">علی حسینی</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">طراح وب سایت</p>
+                </div>
+
+                <!-- Center Link-->
+                <div class="order-1 md:order-2">
+                    <ul class="flex flex-wrap justify-center gap-6 text-sm">
+                        <li><a href="#"
+                                class="text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">تماس
+                                با ما</a></li>
+                        <li><a href="#"
+                                class="text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">قوانین
+                                و مقررات</a></li>
+                        <li><a href="#"
+                                class="text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">حریم
+                                خصوصی</a></li>
+                        <li><a href="#"
+                                class="text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition">درباره
+                                ما</a></li>
+                    </ul>
+                </div>
+
+                <!-- Left Social Media -->
+                <div class="order-3">
+                    <div class="flex justify-center md:justify-start gap-4">
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-indigo-600 hover:text-white transition">
+                            <i class="fab fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-indigo-600 hover:text-white transition">
+                            <i class="fab fa-twitter text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-indigo-600 hover:text-white transition">
+                            <i class="fab fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-indigo-600 hover:text-white transition">
+                            <i class="fab fa-telegram-plane text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Line hr -->
+            <div class="border-t border-gray-200 dark:border-gray-700 my-6"></div>
+
+            <!-- Bottom -->
+            <div class="text-center text-xs text-gray-500 dark:text-gray-400">
+                <p>© ۱۴۰۳ تمامی حقوق برای <span class="font-medium">علی</span> محفوظ است.</p>
+                <p class="mt-1">تمامی محتوا و خدمات این سایت تحت قوانین جمهوری اسلامی ایران می‌باشد.</p>
+            </div>
+        </div>
+    </footer>
+    <!------------------- Start Footer ----------------->
+</body>
+
+</html>
